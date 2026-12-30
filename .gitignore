@@ -22,3 +22,10 @@ Thumbs.db
 *.tmp
 *.bak
 output/
+reports/
+
+# Downloaded pretrained ONNX weights & runtime gallery
+models/*.onnx
+models/*.part
+data/gallery.npz
+
