@@ -147,6 +147,19 @@ python cli.py download-models
 
 > **Headless / Docker / Server environments:** Install `opencv-contrib-python-headless>=4.8.0` instead of `opencv-contrib-python` when no GUI display server is available.
 
+### One-Click Web UI (Easiest Way to Run)
+
+No CLI flags needed — launch the interactive Streamlit web studio:
+
+- **Windows:** Double-click `run.bat` (auto-downloads models on first run and opens your browser).
+- **Any OS:**
+  ```bash
+  python -m pip install -r requirements-ui.txt
+  python -m streamlit run app.py
+  ```
+
+The web UI includes tabs for **Recognize** (webcam snapshot or upload, live green/red boxes + latency), **Register** (with consent checkbox + one-click identity/gallery deletion), and **Benchmark** (CPU FPS & p95 latency).
+
 ---
 
 ## 8. Screenshots and Demo Video
